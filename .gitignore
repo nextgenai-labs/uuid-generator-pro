@@ -41,3 +41,6 @@ coverage/
 
 # large demo recordings
 *.mkv
+
+# Local release artifacts
+release/
